@@ -1,0 +1,41 @@
+/* Classification scheme. Every entry has one family (cat), one domain (dom) and one form (form). */
+QV.cats = [
+  { id: 'single', name: 'Single qubits and single systems', blurb: 'Pictures of one qubit, one qutrit, or one collective spin: where a single state sits and how its phase behaves.' },
+  { id: 'multi', name: 'Multi-qubit states', blurb: 'Ways to show a register of several qubits: amplitudes, probabilities, density matrices and Pauli expectations.' },
+  { id: 'phase', name: 'Phase space and quasi-probability', blurb: 'Wigner, Husimi and P functions, quadratures and other phase-space pictures for oscillators, light and qudits.' },
+  { id: 'geom', name: 'Geometry of states and entanglement', blurb: 'Convex sets, polytopes, chambers and graphs that organize which states and gates are possible.' },
+  { id: 'entropy', name: 'Entropy, Shannon theory and communication', blurb: 'Entropy diagrams, capacities, rate regions and protocol pictures from quantum Shannon theory and networking.' },
+  { id: 'meas', name: 'Measurement and discrimination', blurb: 'POVMs, bases, dilations and the geometry of telling states apart.' },
+  { id: 'found', name: 'Nonlocality, contextuality and foundations', blurb: 'Bell scenarios, correlation sets, contextuality graphs and thought-experiment diagrams.' },
+  { id: 'causal', name: 'Causal structure and higher-order processes', blurb: 'Diagrams for networks of channels, combs, process matrices and indefinite causal order.' },
+  { id: 'circ', name: 'Circuits, gates and compilation', blurb: 'Circuit diagrams, schedules, pulses and compiler views of quantum programs.' },
+  { id: 'calc', name: 'Tensor networks and diagrammatic calculi', blurb: 'Graphical languages where pictures are equations: tensor networks, ZX, ZH, ZW and categorical diagrams.' },
+  { id: 'dd', name: 'Decision diagrams', blurb: 'Compressed graph data structures for quantum states and operators used in simulation and verification.' },
+  { id: 'dyn', name: 'Dynamics and open systems', blurb: 'Time evolution, decoherence, level structure, scrambling and dynamical phase transitions.' },
+  { id: 'algo', name: 'Algorithms and variational methods', blurb: 'Pictures of how algorithms move amplitude, and how variational optimizers move through parameter space.' },
+  { id: 'mbqc', name: 'Measurement-based and photonic', blurb: 'Cluster states, measurement patterns, fusion, interferometers and photonic sampling.' },
+  { id: 'hw', name: 'Hardware and device layout', blurb: 'Connectivity graphs, error maps, frequency plans, chip layouts and cryogenic wiring.' },
+  { id: 'cal', name: 'Calibration and characterization', blurb: 'The standard experimental plots used to tune up and characterize physical qubits.' },
+  { id: 'bench', name: 'Measurement statistics and benchmarking', blurb: 'Counts, distributions and system-level benchmarks such as XEB, quantum volume and CLOPS.' },
+  { id: 'noise', name: 'Noise, channels and error mitigation', blurb: 'Matrix pictures of quantum channels, noise spectra, error budgets and mitigation plots.' },
+  { id: 'qec', name: 'Quantum error correction', blurb: 'Codes, lattices, decoding graphs, syndromes, surgery, factories and threshold plots.' },
+  { id: 'topo', name: 'Topological', blurb: 'Anyons, braids, fusion trees, knots, Majorana chains and geometric phases.' },
+  { id: 'metro', name: 'Metrology and thermodynamics', blurb: 'Precision scaling, Fisher information, majorization curves and heat-engine cycles.' },
+  { id: 'comp', name: 'Composite views and reports', blurb: 'Dashboards and overlays that combine several primitive visualizations into one report.' },
+];
+QV.doms = { theory: 'Quantum information theory', computing: 'Quantum computing and software', hardware: 'Hardware and experiment' };
+QV.forms = { geometric: 'Geometric picture', plot: 'Data plot', matrix: 'Matrix or heatmap', diagram: 'Diagrammatic notation or schematic', graph: 'Graph or network' };
+QV.merged = [
+  ['Process matrix (chi-matrix) plot', 'Process tomography matrix plot (chi matrix)'],
+  ['Crosstalk heatmap', 'Crosstalk matrix plot'],
+  ['Anyon braiding diagram', 'Braiding diagram'],
+  ['Worldline diagram', 'Anyon worldline diagram'],
+  ['Coupling graph', 'Gate map / coupling map'],
+  ['Counts bar plot', 'Measurement histogram'],
+  ['Shot scatter plot (IQ blobs)', 'IQ-plane plot (readout discrimination)'],
+  ['Gaussian-state covariance ellipse and symplectic-eigenvalue plot', 'Squeezing ellipse'],
+  ['Detector graph', 'Decoding graph'],
+  ['Loss landscape (VQE / QAOA)', 'Variational landscape plot'],
+  ['Energy convergence plot', 'Cost-function trajectory plot'],
+  ['Phase wheel / clock-face amplitude display', 'Circle notation'],
+];
