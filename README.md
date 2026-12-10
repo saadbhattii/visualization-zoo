@@ -14,18 +14,6 @@ or serve the folder with any static server (for example `python3 -m http.server`
 No build step is needed. Offline, fonts fall back to system fonts and external links
 will not open, but every plate and explanation works.
 
-## Deployment
-
-The site is hosted on Cloudflare Pages. It is static, so there is nothing to build:
-
-1. In the Cloudflare dashboard, go to Workers & Pages, Create, Pages, and connect
-   this GitHub repository.
-2. Production branch: `main`. Framework preset: None.
-3. Build command: leave empty. Build output directory: `/`.
-
-Every push to `main` then redeploys the site, and other branches get preview URLs.
-Run `node test/validate.js` before pushing to check every entry.
-
 ## Pages
 
 - Catalog: search, and filter by family (22), domain (3) and form (5).
