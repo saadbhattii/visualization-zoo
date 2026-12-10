@@ -9,9 +9,6 @@ example, where it is used, related entries, and links for further study.
 
 ## Open it
 
-The site is published with GitHub Pages at
-**https://saadbhattii.github.io/visualization-zoo/**.
-
 To run it locally, clone the repository and open `index.html` in a modern browser,
 or serve the folder with any static server (for example `python3 -m http.server`).
 No build step is needed. Offline, fonts fall back to system fonts and external links
@@ -19,10 +16,15 @@ will not open, but every plate and explanation works.
 
 ## Deployment
 
-`.github/workflows/pages.yml` runs on every push to `main`: it runs
-`test/validate.js`, copies the site files into `_site`, and deploys them to GitHub
-Pages. To turn it on once, go to Settings, Pages, and set the source to
-"GitHub Actions".
+The site is hosted on Cloudflare Pages. It is static, so there is nothing to build:
+
+1. In the Cloudflare dashboard, go to Workers & Pages, Create, Pages, and connect
+   this GitHub repository.
+2. Production branch: `main`. Framework preset: None.
+3. Build command: leave empty. Build output directory: `/`.
+
+Every push to `main` then redeploys the site, and other branches get preview URLs.
+Run `node test/validate.js` before pushing to check every entry.
 
 ## Pages
 
@@ -37,7 +39,7 @@ Pages. To turn it on once, go to Settings, Pages, and set the source to
 ## Files
 
 - `index.html`, `css/style.css`, `js/app.js`: the site.
-- `favicon.svg`, `404.html`, `.nojekyll`: hosting files for GitHub Pages.
+- `favicon.svg`: the browser tab icon.
 - `js/lib.js`: shared SVG and physics helpers (plots, heatmaps, Bloch spheres,
   circuits, graphs, Wigner functions, a small state-vector simulator).
 - `js/cats.js`: the classification scheme and the list of merged items.
