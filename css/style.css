@@ -119,14 +119,3 @@ td a.cell { color: var(--ink); font-weight: 700; }
 td .heat0 { display: block; text-align: center; }
 @media (max-width: 700px) { .top { position: static; } .topnav { margin-left: 0; width: 100%; } .gh { position: absolute; right: 10px; top: 6px; } .top { position: relative; } }
 .foot a { color: inherit; }
-/* faint graph-paper grid behind the page */
-body {
-  background-color: var(--paper);
-  background-image:
-    linear-gradient(to right, rgba(23, 32, 43, .035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(23, 32, 43, .035) 1px, transparent 1px),
-    linear-gradient(to right, rgba(23, 32, 43, .05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(23, 32, 43, .05) 1px, transparent 1px);
-  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
-  background-attachment: fixed;
-}
