@@ -1,5 +1,5 @@
 :root {
-  --paper: #eef1f4; --panel: #ffffff; --ink: #17202b; --ink2: #4a5563; --line: #d4dae1;
+  --paper: #ffffff; --panel: #ffffff; --ink: #17202b; --ink2: #4a5563; --line: #d4dae1;
   --accent: #2f5bd3; --accent-ink: #ffffff; --warm: #c2452d; --plate: #ffffff; --chip: #e3e8ee;
   --display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
   --body: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, sans-serif;
