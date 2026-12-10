@@ -5,11 +5,14 @@ theory, quantum computing and quantum hardware. Each entry has an example plate 
 in the browser, an explanation of what it shows and how to read it, notes on the
 example, where it is used, related entries, and links for further study.
 
+![The catalog home page](docs/preview-home.png)
+
 ## Open it
 
-Unzip and open `index.html` in a modern browser (Chrome, Firefox, Safari, Edge).
-No server or build step is needed. Offline, fonts fall back to system fonts and
-external links will not open, but every plate and explanation works.
+To run it locally, clone the repository and open `index.html` in a modern browser,
+or serve the folder with any static server (for example `python3 -m http.server`).
+No build step is needed. Offline, fonts fall back to system fonts and external links
+will not open, but every plate and explanation works.
 
 ## Pages
 
@@ -24,6 +27,7 @@ external links will not open, but every plate and explanation works.
 ## Files
 
 - `index.html`, `css/style.css`, `js/app.js`: the site.
+- `favicon.svg`: the browser tab icon.
 - `js/lib.js`: shared SVG and physics helpers (plots, heatmaps, Bloch spheres,
   circuits, graphs, Wigner functions, a small state-vector simulator).
 - `js/cats.js`: the classification scheme and the list of merged items.
