@@ -5,8 +5,6 @@ theory, quantum computing and quantum hardware. Each entry has an example plate 
 in the browser, an explanation of what it shows and how to read it, notes on the
 example, where it is used, related entries, and links for further study.
 
-![The catalog home page](docs/preview-home.png)
-
 ## Open it
 
 To run it locally, clone the repository and open `index.html` in a modern browser,
