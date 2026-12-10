@@ -41,6 +41,7 @@ main { max-width: 1440px; margin: 0 auto; padding: clamp(14px, 3vw, 36px); }
 .side { position: sticky; top: calc(76px + env(safe-area-inset-top, 0px)); max-height: calc(100vh - 96px); overflow: auto; padding-right: 6px; }
 .side label.search { display: block; font-weight: 700; margin-bottom: 6px; }
 .side input[type=search] { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; }
+.side input[type=search]:focus, .side input[type=search]:focus-visible { outline: none; border-color: var(--ink2); }
 .side h2 { font-size: 1rem; margin: 20px 0 6px; }
 .fam { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; background: none; border: 0; padding: 5px 6px; border-radius: 6px; color: var(--ink); font: inherit; font-size: .92rem; cursor: pointer; }
 .fam:hover { background: var(--chip); }
