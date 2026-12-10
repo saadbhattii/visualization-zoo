@@ -24,8 +24,8 @@
   function catalog() {
     setNav('catalog'); document.title = 'Quantum Visualization Zoo';
     const counts = Object.fromEntries(CATS.map(c => [c.id, E.filter(e => e.cat === c.id).length]));
-    main.innerHTML = `<section class="hero"><h1>Every way we draw a quantum state, gate, device and code</h1>
-      <p>${E.length} visualizations from quantum information theory, quantum computing and quantum hardware, sorted into ${CATS.length} families. Each one has a worked example plate, how to read it, where it is used and where to learn more. The bar below is the whole collection, one segment per family, sized by how many specimens it holds.</p>
+    main.innerHTML = `<section class="hero"><h1>A collection of visualizations from quantum information theory, computing and hardware</h1>
+      <p>${E.length} visualizations, sorted into ${CATS.length} families. Each one has a worked example plate, how to read it, where it is used and where to learn more. The bar below is the whole collection, one segment per family, sized by how many specimens it holds.</p>
       <div class="spectrum" role="group" aria-label="Filter by family">${CATS.map(c => `<button type="button" style="flex-grow:${counts[c.id]};background:${famColor(c.id)}" title="${esc(c.name)} (${counts[c.id]})" aria-label="${esc(c.name)}, ${counts[c.id]} visualizations" aria-pressed="${state.cat === c.id}" data-cat="${c.id}"></button>`).join('')}</div>
       <div class="spectrum-legend"><span>states and theory</span><span>circuits and dynamics</span><span>hardware and error correction</span></div></section>
       <div class="layout"><aside class="side" aria-label="Filters">
