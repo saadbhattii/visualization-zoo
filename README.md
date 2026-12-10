@@ -7,9 +7,20 @@ example, where it is used, related entries, and links for further study.
 
 ## Open it
 
-Unzip and open `index.html` in a modern browser (Chrome, Firefox, Safari, Edge).
-No server or build step is needed. Offline, fonts fall back to system fonts and
-external links will not open, but every plate and explanation works.
+The site is published with GitHub Pages at
+**https://saadbhattii.github.io/visualization-zoo/**.
+
+To run it locally, clone the repository and open `index.html` in a modern browser,
+or serve the folder with any static server (for example `python3 -m http.server`).
+No build step is needed. Offline, fonts fall back to system fonts and external links
+will not open, but every plate and explanation works.
+
+## Deployment
+
+`.github/workflows/pages.yml` runs on every push to `main`: it runs
+`test/validate.js`, copies the site files into `_site`, and deploys them to GitHub
+Pages. To turn it on once, go to Settings, Pages, and set the source to
+"GitHub Actions".
 
 ## Pages
 
@@ -24,6 +35,7 @@ external links will not open, but every plate and explanation works.
 ## Files
 
 - `index.html`, `css/style.css`, `js/app.js`: the site.
+- `favicon.svg`, `404.html`, `.nojekyll`: hosting files for GitHub Pages.
 - `js/lib.js`: shared SVG and physics helpers (plots, heatmaps, Bloch spheres,
   circuits, graphs, Wigner functions, a small state-vector simulator).
 - `js/cats.js`: the classification scheme and the list of merged items.
