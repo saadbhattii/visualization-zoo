@@ -5,13 +5,6 @@ theory, quantum computing and quantum hardware. Each entry has an example plate 
 in the browser, an explanation of what it shows and how to read it, notes on the
 example, where it is used, related entries, and links for further study.
 
-## Open it
-
-To run it locally, clone the repository and open `index.html` in a modern browser,
-or serve the folder with any static server (for example `python3 -m http.server`).
-No build step is needed. Offline, fonts fall back to system fonts and external links
-will not open, but every plate and explanation works.
-
 ## Pages
 
 - Catalog: search, and filter by family (22), domain (3) and form (5).
